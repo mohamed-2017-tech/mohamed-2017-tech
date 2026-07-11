@@ -82,9 +82,9 @@ Application médicale auditée au niveau sécurité et durcie techniquement pour
 
 ## 📚 Formation
 
-- **Bootcamp Full-Stack MERN** (2022) - ReBootKamp (RBK)
-- **Master Professionnel en Sécurité des Systèmes et Réseaux Informatiques** (2014)
-- **Licence Appliquée en Informatique** (2011)
+- **Bootcamp Full-Stack MERN** (2022) - ReBootKamp (RBK).
+- **Master Professionnel en Sécurité des Systèmes et Réseaux Informatiques** (2014).
+- **Licence Appliquée en Informatique** (2011).
 
 ---
 
